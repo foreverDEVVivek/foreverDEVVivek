@@ -6,7 +6,7 @@
 
 *I build production-grade backend systems and event-driven platforms that stay fast and reliable under real-world load.*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vivek-kumar)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/foreverDevVivek)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:spareg1234@gmail.com)
 [![Location](https://img.shields.io/badge/Location-Noida%2C%20India-success?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 
@@ -16,7 +16,7 @@
 
 ## 👨‍💻 About Me
 
-Java-focused Full Stack Developer with **2+ years** of experience designing and shipping production-grade backend systems using **Spring Boot** and **event-driven microservices**. I've delivered mission-critical IoT and enterprise platforms for **ONGC** and **Denso India**, cutting response latency by up to **40%** and improving throughput by **40–60%** through algorithmic and architectural optimization.
+Java-focused Full Stack Developer with **3+ years** of experience designing and shipping production-grade backend systems using **Spring Boot** and **event-driven microservices**. I've delivered mission-critical IoT and enterprise platforms for **ONGC** and **Denso India**, cutting response latency by up to **40%** and improving throughput by **40–60%** through algorithmic and architectural optimization.
 
 I'm comfortable owning a service end-to-end: from data modeling and API design to cloud deployment and monitoring.
 
@@ -82,7 +82,7 @@ I'm comfortable owning a service end-to-end: from data modeling and API design t
 ## 💼 Experience
 
 ### Full Stack Developer — Psiborg Technologies, Noida
-*Jan 2025 – Jul 2026*
+*Jan 2025 – Present*
 
 **IoT Trolley Tracking System for Denso India Pvt. Ltd.**
 
@@ -96,7 +96,7 @@ I'm comfortable owning a service end-to-end: from data modeling and API design t
 - Reduced time complexity of core algorithms by **60%** through profiling and code review
 
 ### Full Stack Developer (Java / Spring Boot) — Foxboro Instrument Company, Ghaziabad
-*Jan 2024 – Jan 2025*
+*July 2023 – Jan 2025*
 
 **IoT Infrastructure Backend for ONGC (Oil and Natural Gas Corporation)**
 
@@ -161,7 +161,7 @@ A full-stack marketplace giving used-vehicle buyers and sellers a trustworthy, s
 I'm always happy to talk about backend architecture, microservices and performance engineering.
 
 📧 **Email:** [spareg1234@gmail.com](mailto:spareg1234@gmail.com)
-💼 **LinkedIn:** [linkedin.com/in/vivek-kumar](https://linkedin.com/in/vivek-kumar)
+💼 **LinkedIn:** [linkedin.com/in/vivek-kumar](https://linkedin.com/in/foreverDevVivek)
 📞 **Phone:** +91 9310460643
 
 <div align="center">
